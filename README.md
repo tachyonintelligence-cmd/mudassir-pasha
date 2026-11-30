@@ -1,2 +1,5 @@
-# mudassir-pasha
-Digital visiting card — Mudassir Pasha [cb:1e5c7c57-2f78-4a17-bae6-30b8a655d0ac]
+# Mudassir Pasha — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/mudassir-pasha/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
